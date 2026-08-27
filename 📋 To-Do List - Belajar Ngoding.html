@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<!-- saved from url=(0060)http://127.0.0.1:5500/Progdas/BELAJAR%20HT/tugas1/index.html -->
+<html lang="id"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📋 To-Do List - Belajar Ngoding</title>
+    <link rel="stylesheet" href="./📋 To-Do List - Belajar Ngoding_files/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- JUDUL -->
+        <h1>📝 To-Do List</h1>
+        <p class="sub-judul">Belajar membuat aplikasi sederhana</p>
+
+        <!-- TANGGAL -->
+        <div class="tanggal" id="today">Kamis, 27 Agustus 2026</div>
+
+        <!-- INPUT TUGAS -->
+        <div class="input-box">
+            <input type="text" id="taskInput" placeholder="Tulis tugas baru...">
+            <button id="addBtn">Tambah</button>
+        </div>
+
+        <!-- FILTER DAN STATISTIK -->
+        <div class="menu">
+            <div class="filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="active">Belum Selesai</button>
+                <button class="filter-btn" data-filter="completed">Selesai</button>
+            </div>
+            <div class="info">
+                <span>Total: <strong id="totalCount">0</strong></span>
+                <span>Selesai: <strong id="doneCount">0</strong></span>
+            </div>
+        </div>
+
+        <!-- DAFTAR TUGAS -->
+        <ul id="taskList" class="task-list"></ul>
+
+        <!-- PESAN KOSONG -->
+        <div id="emptyState" class="empty-message" style="display: block;">
+            <p>✨ Belum ada tugas nih</p>
+            <p class="kecil">Tambahkan tugas di atas!</p>
+        </div>
+
+        <!-- TOMBOL HAPUS SEMUA SELESAI -->
+        <button id="clearCompleted" class="hapus-btn">
+            🗑️ Hapus Tugas Selesai
+        </button>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <p>Dibuat dengan ❤️ untuk belajar JavaScript</p>
+        </div>
+    </div>
+
+    <script src="./📋 To-Do List - Belajar Ngoding_files/script.js.download"></script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
