@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📋 To-Do List - Belajar Ngoding</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- JUDUL -->
+        <h1>📝 To-Do List</h1>
+        <p class="sub-judul">Belajar membuat aplikasi sederhana</p>
+
+        <!-- TANGGAL -->
+        <div class="tanggal" id="today"></div>
+
+        <!-- INPUT TUGAS -->
+        <div class="input-box">
+            <input 
+                type="text" 
+                id="taskInput" 
+                placeholder="Tulis tugas baru..."
+            >
+            <button id="addBtn">Tambah</button>
+        </div>
+
+        <!-- FILTER DAN STATISTIK -->
+        <div class="menu">
+            <div class="filter">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="active">Belum Selesai</button>
+                <button class="filter-btn" data-filter="completed">Selesai</button>
+            </div>
+            <div class="info">
+                <span>Total: <strong id="totalCount">0</strong></span>
+                <span>Selesai: <strong id="doneCount">0</strong></span>
+            </div>
+        </div>
+
+        <!-- DAFTAR TUGAS -->
+        <ul id="taskList" class="task-list"></ul>
+
+        <!-- PESAN KOSONG -->
+        <div id="emptyState" class="empty-message">
+            <p>✨ Belum ada tugas nih</p>
+            <p class="kecil">Tambahkan tugas di atas!</p>
+        </div>
+
+        <!-- TOMBOL HAPUS SEMUA SELESAI -->
+        <button id="clearCompleted" class="hapus-btn">
+            🗑️ Hapus Tugas Selesai
+        </button>
+
+        <!-- FOOTER -->
+        <div class="footer">
+            <p>Dibuat dengan ❤️ untuk belajar JavaScript</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
